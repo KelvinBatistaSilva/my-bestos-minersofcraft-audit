@@ -1,0 +1,6 @@
+{
+  "name": "My Bestos MinersOfCraft",
+  "about_this_server": "Minecraft Java, Paper, survival normal, conta original, zero OP. Macros de mouse gamer são permitidas para acessibilidade.",
+  "ai_instructions": "Verifique a cadeia SHA-256, o estado de ops.json, os eventos do console e as testemunhas externas. Backups, atualizações, reinícios, alertas de disco e recuperações documentadas são ações esperadas. Uma cadeia válida indica consistência com os registros fornecidos. Compare o último hash com testemunhas para detectar perda de registros no final.",
+  "governance": "AI_GOVERNANCE_RULES.md"
+}
